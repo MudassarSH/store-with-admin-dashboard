@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "components/modals/store-modals.jsx", "hooks/use-store-modal.jsx", "lib/pismaDb.js", "lib/utils.js", "app/(root)/(routes)/page.jsx", "providers/modal-provider.jsx", "middleware.js", "app/(auth)/layout.jsx", "app/(auth)/(routes)/sign-in/[[...sign-in]]/page.jsx", "app/layout.jsx"],
+  "exclude": ["node_modules"]
+}
